@@ -12,10 +12,11 @@
 |---|---|
 | ماك M1 / M2 / M3 / M4 (Apple Silicon) | [**AS-Barcode-mac-AppleSilicon.zip**](https://github.com/ahmedsartist-ux/AS-Barcode/releases/latest/download/AS-Barcode-mac-AppleSilicon.zip) |
 | ماك Intel | [**AS-Barcode-mac-Intel.zip**](https://github.com/ahmedsartist-ux/AS-Barcode/releases/latest/download/AS-Barcode-mac-Intel.zip) |
+| ويندوز 10 / 11 (64-bit) | [**AS-Barcode-windows.zip**](https://github.com/ahmedsartist-ux/AS-Barcode/releases/latest/download/AS-Barcode-windows.zip) |
 
 تعرف نوع جهازك من قايمة التفاحة ← About This Mac: لو مكتوب Chip: Apple M… يبقى Apple Silicon، ولو Processor: Intel يبقى Intel.
 
-الإصدار الحالي: **1.0.0** — macOS 13 أو أحدث. اللينكات دي دايمًا بتجيب أحدث نسخة.
+الإصدار الحالي: **1.0.0** — macOS 13 أو أحدث، وويندوز 10 / 11. اللينكات دي دايمًا بتجيب أحدث نسخة.
 
 💡 **الأسهل:** ثبّته من [**AS Store**](https://ahmedsartist-ux.github.io): بيختار النسخة المناسبة لجهازك ويحدّث برامجك لوحده.
 
@@ -24,6 +25,8 @@
 1. افتح الملف اللي نزل (لو المتصفح ما فكّوش لوحده) واسحب البرنامج لفولدر **Applications**.
 2. أول مرة تفتحه: لو الماك قال إنه مش قادر يتأكد منه ← **Done** ← System Settings ← Privacy & Security ← **Open Anyway**.
    (macOS 14 أو أقدم: كليك يمين على البرنامج ← **Open** ← **Open**.)
+
+**على ويندوز:** فك الضغط عن الملف (كليك يمين ← **Extract All**) وافتح **AS Barcode.exe** من الفولدر. لو ظهرت رسالة Windows protected your PC ← **More info** ← **Run anyway**. ولو نزّلته من AS Store على ويندوز بيتثبت لوحده ويعمل له اختصار في قايمة Start وعلى سطح المكتب.
 
 ## التفعيل
 
