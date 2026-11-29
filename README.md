@@ -12,7 +12,7 @@
 |---|---|
 | ماك M1 / M2 / M3 / M4 (Apple Silicon) | [**AS-Barcode-mac-AppleSilicon.zip**](https://github.com/ahmedsartist-ux/AS-Barcode/releases/latest/download/AS-Barcode-mac-AppleSilicon.zip) |
 | ماك Intel | [**AS-Barcode-mac-Intel.zip**](https://github.com/ahmedsartist-ux/AS-Barcode/releases/latest/download/AS-Barcode-mac-Intel.zip) |
-| ويندوز 10 / 11 (64-bit) | [**AS-Barcode-windows.zip**](https://github.com/ahmedsartist-ux/AS-Barcode/releases/latest/download/AS-Barcode-windows.zip) |
+| ويندوز 10 / 11 — 64 بت | [**AS-Barcode-windows.zip**](https://github.com/ahmedsartist-ux/AS-Barcode/releases/latest/download/AS-Barcode-windows.zip) |
 
 تعرف نوع جهازك من قايمة التفاحة ← About This Mac: لو مكتوب Chip: Apple M… يبقى Apple Silicon، ولو Processor: Intel يبقى Intel.
 
